@@ -1,7 +1,12 @@
 {
-  "alerts": {},
+  "alerts": {
+    "skin|阿轲|红太狼": {
+      "count": 1,
+      "first_seen": "2026-12-31"
+    }
+  },
   "initialized": true,
-  "last_run_cst": "2026-12-30 11:23:31",
+  "last_run_cst": "2026-12-31 11:33:00",
   "returns": {},
   "seen_news": [
     "802030",
@@ -156,6 +161,15 @@
         "poster": "https://game-1255653016.file.myqcloud.com/manage/compress/custom_wzry_A1/e9fa5801225319fed4b7eca5f3c8b626.jpg",
         "quality": "",
         "url": ""
+      },
+      "红太狼": {
+        "acquire": "S46赛季战令进阶版获取",
+        "date": "20261229",
+        "desc": "王者荣耀×喜羊羊与灰太狼 IP联动皮肤",
+        "id": "11610",
+        "poster": "https://game-1255653016.file.myqcloud.com/manage/compress/custom_wzry_A1/126267be0b4da9a0c88d52170b534aaf.jpg",
+        "quality": "史诗",
+        "url": "https://pvp.qq.com/ingame/all/tobe/skin/0101-htlak.html?ADTAG=pvp.skin.syzxpf"
       },
       "罗刹妄海": {
         "acquire": "商城直售获取",

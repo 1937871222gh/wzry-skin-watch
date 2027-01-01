@@ -1,12 +1,12 @@
 {
   "alerts": {
     "skin|阿轲|红太狼": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-31"
     }
   },
   "initialized": true,
-  "last_run_cst": "2026-12-31 11:33:00",
+  "last_run_cst": "2027-01-01 11:40:56",
   "returns": {},
   "seen_news": [
     "802030",
